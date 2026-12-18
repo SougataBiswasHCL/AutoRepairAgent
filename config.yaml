@@ -1,0 +1,4 @@
+{
+  "gcp": {"project": "", "location": "us-central1", "model": ""},
+  "app": {"host": "127.0.0.1", "port": 8501, "mode": "offline"}
+}
